@@ -1,0 +1,11 @@
+{
+  "name": "anime-proxy-worker-hono",
+  "private": true,
+  "version": "1.0.0",
+  "description": "CORS Proxy using Hono",
+  "main": "index.js",
+  "dependencies": {
+    "hono": "^4.0.0" 
+  }
+}
+
