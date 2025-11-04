@@ -1,0 +1,4 @@
+name = "anime-cors-proxy-hono" # আপনার Worker এর নাম
+main = "index.js"
+compatibility_date = "2024-01-01" 
+
